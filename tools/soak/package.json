@@ -11,6 +11,6 @@
   },
   "dependencies": {
     "@theirside/sdk": "workspace:*",
-    "axios": "^1.21.0"
+    "axios": "^1.22.0"
   }
 }
